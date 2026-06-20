@@ -202,3 +202,6 @@ void riproduciSuono(const unsigned char* arrayAudio, unsigned int lunghezzaAudio
   dacDisable(DAC_PIN);
   pinMode(DAC_PIN, INPUT);
 }
+
+
+//prova un attimo per capire le branches 
